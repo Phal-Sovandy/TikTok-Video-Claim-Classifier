@@ -1,4 +1,4 @@
-# TikTok Video Content Classification
+# TikTok Claim Video Classifier: Classifying Videos using Machine Learning
 
 ## Project Overview
 
